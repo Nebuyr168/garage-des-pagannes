@@ -1,0 +1,112 @@
+/* ===========================================================================
+   GARAGE DES PAGANNES — home.css
+   Styles spécifiques à l'accueil : les 3 propositions ont chacune un hero
+   et une composition distincts (layout, typo, composants).
+   =========================================================================== */
+
+/* Bascule entre les 3 propositions */
+.prop{display:none}
+body[data-style="essentiel"] .prop--essentiel{display:block}
+body[data-style="signature"] .prop--signature{display:block}
+body[data-style="prestige"]  .prop--prestige{display:block}
+
+/* Bandeau « vous regardez le style… » */
+.prop-flag{display:flex;align-items:center;gap:14px;flex-wrap:wrap;
+  padding:14px var(--pad);background:var(--surface);border-bottom:1px solid var(--line);font-size:.85rem}
+body[data-style="signature"] .prop-flag,body[data-style="prestige"] .prop-flag{background:var(--surface);color:var(--text)}
+body[data-style="signature"] .prop-flag{background:var(--ink);color:#fff}
+.prop-flag b{font-family:var(--font-display);text-transform:var(--dtt);letter-spacing:var(--dls)}
+.prop-flag .tag{display:inline-flex;align-items:center;gap:7px;padding:4px 11px;border-radius:100px;
+  background:var(--accent);color:#fff;font-weight:800;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase}
+.prop-flag .vitrine{margin-left:auto;color:var(--muted);font-weight:600;letter-spacing:.04em}
+body[data-style="signature"] .prop-flag .vitrine{color:rgba(255,255,255,.6)}
+
+/* =========================================================================
+   HERO 01 — ESSENTIEL (clair, aéré, split)
+   ========================================================================= */
+.hero-e{padding:clamp(40px,6vw,80px) 0 clamp(50px,7vw,90px);background:
+  linear-gradient(180deg,#fff,var(--surface))}
+.hero-e .container{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,5vw,64px);align-items:center}
+.hero-e h1{font-size:clamp(2.4rem,5.4vw,4rem);margin:.34em 0 .4em}
+.hero-e h1 em{font-style:normal;color:var(--accent)}
+.hero-e .chips{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 30px}
+.hero-e .chip{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:100px;
+  background:#fff;border:1px solid var(--line);font-weight:700;font-size:.84rem;box-shadow:var(--shadow)}
+.hero-e .chip svg{width:16px;height:16px;color:var(--accent)}
+.hero-e__media{position:relative}
+.hero-e__media img{width:100%;border-radius:var(--radius-lg);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.hero-e__float{position:absolute;left:-18px;bottom:-22px;background:#fff;border:1px solid var(--line);
+  border-radius:16px;padding:16px 20px;box-shadow:var(--shadow);display:flex;align-items:center;gap:14px;max-width:260px}
+.hero-e__float .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--accent);color:#fff;flex-shrink:0}
+.hero-e__float b{display:block;font-family:var(--font-display);font-size:1rem}
+.hero-e__float span{font-size:.8rem;color:var(--muted)}
+
+/* =========================================================================
+   HERO 02 — SIGNATURE (sombre, industriel, affirmé)
+   ========================================================================= */
+.hero-s{position:relative;min-height:clamp(520px,80vh,720px);display:flex;align-items:flex-end;
+  color:#fff;overflow:hidden;background:var(--ink)}
+.hero-s__bg{position:absolute;inset:0}
+.hero-s__bg img{width:100%;height:100%;object-fit:cover;opacity:.42}
+.hero-s__bg::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(180deg,rgba(16,18,22,.55),rgba(16,18,22,.92)),
+  linear-gradient(90deg,rgba(208,24,24,.22),transparent 55%)}
+.hero-s__slash{position:absolute;top:0;right:0;width:42%;height:100%;
+  background:repeating-linear-gradient(135deg,rgba(208,24,24,.16) 0 2px,transparent 2px 16px);
+  clip-path:polygon(30% 0,100% 0,100% 100%,0% 100%);pointer-events:none}
+.hero-s .container{position:relative;padding-bottom:clamp(40px,7vw,80px);padding-top:clamp(50px,7vw,80px)}
+.hero-s .eyebrow{color:#fff}
+.hero-s .eyebrow::before{background:var(--accent)}
+.hero-s h1{font-size:clamp(2.8rem,8vw,6rem);line-height:.92;margin:.2em 0 .3em;max-width:16ch}
+.hero-s h1 .red{color:var(--accent)}
+.hero-s .lead{color:rgba(255,255,255,.82);font-size:1.15rem}
+.hero-s .btn-row{justify-content:flex-start;margin-top:30px}
+.hero-s__bar{margin-top:clamp(34px,5vw,54px);display:grid;grid-template-columns:repeat(4,auto);gap:clamp(20px,4vw,46px);
+  padding-top:26px;border-top:1px solid rgba(255,255,255,.16)}
+.hero-s__bar .n{font-family:var(--font-display);font-weight:600;font-size:clamp(1.6rem,3vw,2.3rem);color:var(--accent)}
+.hero-s__bar .l{font-size:.82rem;color:rgba(255,255,255,.7);text-transform:uppercase;letter-spacing:.08em}
+
+/* =========================================================================
+   HERO 03 — PRESTIGE (premium futuriste, verre + glow)
+   ========================================================================= */
+.hero-p{position:relative;padding:clamp(54px,8vw,110px) 0 clamp(50px,7vw,90px);overflow:hidden;
+  background:radial-gradient(1100px 600px at 70% -10%,rgba(232,21,18,.20),transparent 60%),var(--bg)}
+.hero-p::before{content:"";position:absolute;inset:0;background-image:
+  linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),
+  linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);
+  background-size:54px 54px;mask-image:radial-gradient(800px 500px at 60% 0,#000,transparent 75%);pointer-events:none}
+.hero-p .container{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(34px,5vw,64px);align-items:center}
+.hero-p h1{font-size:clamp(2.6rem,6vw,4.6rem);margin:.3em 0 .4em;
+  background:linear-gradient(180deg,#fff,#aeb6c4);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-p h1 .glow{background:linear-gradient(180deg,#ff5b53,var(--red));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-p .lead{color:var(--muted)}
+.hero-p .btn-row{justify-content:flex-start;margin-top:30px}
+.hero-p__media{position:relative}
+.hero-p__media img{width:100%;border-radius:var(--radius-lg);aspect-ratio:4/3;object-fit:cover;
+  border:1px solid rgba(255,255,255,.1)}
+.hero-p__media::after{content:"";position:absolute;inset:-1px;border-radius:var(--radius-lg);
+  box-shadow:0 0 90px -10px rgba(232,21,18,.5);pointer-events:none}
+.hero-p__glass{position:absolute;right:-14px;bottom:-20px;display:flex;gap:16px;padding:16px 20px;
+  background:rgba(255,255,255,.06);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.12);
+  border-radius:18px}
+.hero-p__glass .n{font-family:var(--font-display);font-size:1.5rem;color:#fff;line-height:1}
+.hero-p__glass .l{font-size:.74rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.hero-p__chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.hero-p__chips span{padding:8px 14px;border-radius:100px;border:1px solid rgba(255,255,255,.14);
+  background:rgba(255,255,255,.04);font-size:.82rem;font-weight:600;color:#cfd5df}
+
+/* =========================================================================
+   Blocs « pourquoi nous » (Essentiel) — image + checklist
+   ========================================================================= */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,64px);align-items:center}
+.split__media img{width:100%;border-radius:var(--radius-lg);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+@media (max-width:860px){
+  .hero-e .container,.hero-p .container,.split{grid-template-columns:1fr}
+  .hero-e__media{order:-1}
+  .hero-s__bar{grid-template-columns:repeat(2,1fr);gap:22px}
+  .hero-p__media{order:-1}
+}
+@media (max-width:520px){
+  .hero-e__float{position:static;margin-top:16px;max-width:none}
+  .hero-p__glass{position:static;margin-top:16px}
+}

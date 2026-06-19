@@ -1,0 +1,10 @@
+# Fichiers de travail internes — NE PAS publier
+_analyse/
+_serve.py
+assets/_partials-pages.html
+tasks/
+conversation.md
+*.pyc
+__pycache__/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Garage des Pagannes — Vente & entretien auto toutes marques à Cholet (49)</title>
+<meta name="description" content="Garage des Pagannes à Cholet (49) : entretien, réparation, contrôle technique, climatisation et vente de véhicules neufs et d'occasion toutes marques. Devis et rendez-vous au 02 41 62 30 58.">
+<link rel="icon" href="photos/logo-garage-pagannes.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@400;500;600;700&family=Barlow:wght@400;500;600;700&family=Syne:wght@600;700;800&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=3">
+<link rel="stylesheet" href="assets/home.css?v=3">
+</head>
+<body class="is-home" data-style="essentiel">
+
+<!-- ============ SPRITE D'ICÔNES ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="ic-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="ic-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+  <symbol id="ic-wrench" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0 5 5l-9 9a2.1 2.1 0 0 1-3-3l9-9z"/><path d="M14.7 6.3 18 3l3 3-3.3 3.3"/></symbol>
+  <symbol id="ic-car" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14M5 17a2 2 0 1 1-4 0 2 2 0 0 1 4 0zm18 0a2 2 0 1 1-4 0 2 2 0 0 1 4 0z"/><path d="M3 17v-5l2-5h12l2 5v5M3 12h18"/></symbol>
+  <symbol id="ic-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m20 6-11 11-5-5"/></symbol>
+  <symbol id="ic-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></symbol>
+  <symbol id="ic-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="ic-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="ic-snow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M4 7l16 10M20 7 4 17M2 12h20"/></symbol>
+  <symbol id="ic-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-2 8 9-12h-7l2-8z"/></symbol>
+  <symbol id="ic-gauge" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 14a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/><path d="m13.4 10.6 4-4"/><path d="M3.3 17a9 9 0 1 1 17.4 0"/></symbol>
+  <symbol id="ic-fuel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 22h12V4a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v18zM15 9h2a2 2 0 0 1 2 2v6a2 2 0 0 0 2 2 2 2 0 0 0 2-2V8l-4-4"/></symbol>
+  <symbol id="ic-cog" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.9 1.2 2 2 0 1 1-4 0 1.7 1.7 0 0 0-2.9-1.2l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.7 1.7 0 0 0 4.6 15a1.7 1.7 0 0 0-1.6-1H3a2 2 0 1 1 0-4h.1A1.7 1.7 0 0 0 4.6 9a1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.7 1.7 0 0 0 9 4.6a1.7 1.7 0 0 0 1-1.6V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9 1.7 1.7 0 0 0 1.6 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+  <symbol id="ic-windshield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17 6.5 7.5A2 2 0 0 1 8.5 6h7a2 2 0 0 1 2 1.5L19 17z"/><path d="M5 17h14M12 6v11"/></symbol>
+  <symbol id="ic-euro" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 7a7 7 0 0 0-11 5 7 7 0 0 0 11 5M4 10h7M4 14h7"/></symbol>
+  <symbol id="ic-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></symbol>
+  <symbol id="ic-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></symbol>
+  <symbol id="ic-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+</svg>
+
+<!-- ============ BARRE DÉMO (sélecteur de styles + Tarifs) ============ -->
+<div class="demo-bar">
+  <span class="demo-bar__label"><b>Maquette&nbsp;HETECH</b> · 3&nbsp;styles</span>
+  <div class="style-switch" role="group" aria-label="Choisir un style">
+    <button data-style-btn="essentiel" aria-pressed="true"><span class="num">01</span><span class="label-full">Essentiel</span></button>
+    <button data-style-btn="signature" aria-pressed="false"><span class="num">02</span><span class="label-full">Signature</span></button>
+    <button data-style-btn="prestige" aria-pressed="false"><span class="num">03</span><span class="label-full">Prestige</span></button>
+  </div>
+  <a href="#tarifs" class="demo-bar__tarifs" data-open-tarifs><svg width="15" height="15"><use href="#ic-euro"/></svg> Tarifs</a>
+</div>
+
+<!-- ============ HEADER SITE ============ -->
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <img src="photos/logo-garage-pagannes.png" alt="Logo Garage des Pagannes">
+      <span class="brand__txt"><b>Garage des Pagannes</b><span>Cholet · 49300</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Navigation principale">
+      <a href="index.html" class="active">Accueil</a>
+      <span class="has-sub">
+        <a href="pages/vehicules.html">Nos véhicules</a>
+        <span class="submenu">
+          <a href="pages/vehicules-neufs.html">Véhicules neufs</a>
+          <a href="pages/vehicules.html">Véhicules d'occasion</a>
+        </span>
+      </span>
+      <a href="pages/prise-de-rdv.html">Prise de rendez-vous</a>
+      <a href="pages/ateliers.html">Nos ateliers</a>
+      <a href="pages/actualites.html">Actualités</a>
+      <a href="pages/contact.html">Contact</a>
+    </nav>
+    <div class="header-cta">
+      <a href="tel:0241623058" class="header-phone">
+        <span class="ic"><svg width="16" height="16"><use href="#ic-phone"/></svg></span>
+        <span><small>Appelez-nous</small><b>02 41 62 30 58</b></span>
+      </a>
+      <button class="nav-burger" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ===================================================================== -->
+<!-- ====================== PROPOSITION 01 — ESSENTIEL =================== -->
+<!-- ===================================================================== -->
+<div class="prop prop--essentiel">
+  <div class="prop-flag">
+    <span class="tag">01</span> <b>Essentiel</b> — épuré & élégant, va à l'essentiel.
+    <span class="vitrine">Site vitrine</span>
+  </div>
+
+  <section class="hero-e">
+    <div class="container">
+      <div class="hero-e__copy reveal">
+        <span class="eyebrow">Garage automobile à Cholet (49)</span>
+        <h1>Vente &amp; entretien <em>toutes marques</em>, près de chez vous à&nbsp;Cholet</h1>
+        <p class="lead">Depuis plus de 30 ans, le Garage des Pagannes prend soin de votre voiture : entretien, réparation, contrôle technique et vente de véhicules neufs comme d'occasion. Une équipe de proximité, un travail soigné, des tarifs maîtrisés.</p>
+        <div class="chips">
+          <span class="chip"><svg><use href="#ic-car"/></svg> Toutes marques</span>
+          <span class="chip"><svg><use href="#ic-euro"/></svg> Financement sur mesure</span>
+          <span class="chip"><svg><use href="#ic-check"/></svg> Reprise de votre véhicule</span>
+          <span class="chip"><svg><use href="#ic-shield"/></svg> Garantie 3 à 24 mois</span>
+        </div>
+        <div class="btn-row" style="justify-content:flex-start">
+          <a href="pages/prise-de-rdv.html" class="btn btn--primary btn--lg"><svg width="18" height="18"><use href="#ic-cal"/></svg> Prendre rendez-vous</a>
+          <a href="pages/vehicules.html" class="btn btn--ghost btn--lg">Découvrir nos véhicules</a>
+        </div>
+      </div>
+      <div class="hero-e__media reveal d2">
+        <img src="photos/photo-recente-3.jpeg" alt="Façade du Garage des Pagannes à Cholet">
+        <div class="hero-e__float">
+          <span class="ic"><svg width="22" height="22"><use href="#ic-shield"/></svg></span>
+          <span><b>Contrôle technique</b><span>Pré-contrôle gratuit &amp; contre-visite offerte</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Nos prestations</span>
+        <h2>Un garage complet, sous le même toit</h2>
+        <p class="lead" style="margin-inline:auto">De la simple vidange au remplacement d'embrayage, de la climatisation au pare-brise : nos techniciens interviennent sur votre véhicule de tourisme, votre utilitaire ou votre camping-car.</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="svc reveal"><div class="svc__ic"><svg><use href="#ic-wrench"/></svg></div><h3>Révision &amp; entretien</h3><p>Vidange et entretien selon les préconisations constructeur, huiles aux normes. La garantie constructeur est préservée.</p></article>
+        <article class="svc reveal d1"><div class="svc__ic"><svg><use href="#ic-cog"/></svg></div><h3>Mécanique générale</h3><p>Distribution, pompe à eau, embrayage, volant moteur bi-masse, injection : des interventions courantes pour notre atelier.</p></article>
+        <article class="svc reveal d2"><div class="svc__ic"><svg><use href="#ic-search"/></svg></div><h3>Recherche de panne</h3><p>Diagnostic électronique (KTS Bosch), panne électrique, alternateur, démarreur : on identifie et on répare.</p></article>
+        <article class="svc reveal"><div class="svc__ic"><svg><use href="#ic-snow"/></svg></div><h3>Climatisation</h3><p>Recharge, recherche de fuite, entretien. Notre atelier est agréé pour intervenir sur la climatisation de votre véhicule.</p></article>
+        <article class="svc reveal d1"><div class="svc__ic"><svg><use href="#ic-shield"/></svg></div><h3>Contrôle technique</h3><p>On s'occupe de tout : pré-contrôle gratuit, rendez-vous au contrôle technique et contre-visite offerte.</p></article>
+        <article class="svc reveal d2"><div class="svc__ic"><svg><use href="#ic-windshield"/></svg></div><h3>Pare-brise &amp; carrosserie</h3><p>Impact, remplacement de pare-brise, rénovation des optiques. Pas d'avance de frais, nous gérons votre sinistre.</p></article>
+      </div>
+      <div style="text-align:center;margin-top:38px" class="reveal"><a href="pages/ateliers.html" class="btn btn--primary">Voir toutes nos prestations <svg width="17" height="17"><use href="#ic-arrow"/></svg></a></div>
+    </div>
+  </section>
+
+  <section class="section section--tight" style="background:var(--surface)">
+    <div class="container split">
+      <div class="split__media reveal"><img src="photos/atelier.jpg" alt="Atelier du Garage des Pagannes"></div>
+      <div class="reveal d1">
+        <span class="eyebrow">Pourquoi nous choisir</span>
+        <h2 style="font-size:clamp(1.9rem,4vw,2.8rem);margin:.35em 0 .7em">Le sérieux d'un pro, la proximité d'un garage de quartier</h2>
+        <ul class="checks">
+          <li><span class="ck"><svg><use href="#ic-check"/></svg></span><span><b>Toutes marques</b> — quelle que soit votre voiture, nous avons les compétences et l'outillage.</span></li>
+          <li><span class="ck"><svg><use href="#ic-check"/></svg></span><span><b>Devis clair et validé avec vous</b> avant toute intervention supplémentaire.</span></li>
+          <li><span class="ck"><svg><use href="#ic-check"/></svg></span><span><b>Véhicule de prêt</b> sur demande pour ne pas rester immobilisé.</span></li>
+          <li><span class="ck"><svg><use href="#ic-check"/></svg></span><span><b>Tourisme, utilitaire &amp; camping-car</b> — intégral, profilé, capucine.</span></li>
+        </ul>
+        <div class="btn-row" style="justify-content:flex-start;margin-top:28px"><a href="pages/contact.html" class="btn btn--primary">Nous contacter</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal"><span class="eyebrow">Nos véhicules</span><h2>Une sélection neuve &amp; occasion, toutes marques</h2><p class="lead">Véhicules révisés et garantis de 3 à 24 mois. Vous cherchez un modèle précis ? Nous réalisons une recherche personnalisée.</p></div>
+      <div class="grid grid-3">
+        <article class="car reveal"><div class="car__img"><img src="photos/photo-recente-2.jpeg" alt="Renault Captur"><span class="car__tag">Occasion</span></div><div class="car__body"><span class="car__brand">Renault</span><h3 class="car__name">Captur</h3><p class="car__sub">1.0 TCe 90 ch Evolution</p><div class="car__meta"><span><svg><use href="#ic-fuel"/></svg> Essence</span><span><svg><use href="#ic-gauge"/></svg> 5 CV</span></div><div class="car__foot"><span class="car__price">19&nbsp;490&nbsp;€<small>À découvrir</small></span><a href="pages/vehicules.html" class="btn btn--primary">Détail</a></div></div></article>
+        <article class="car reveal d1"><div class="car__img"><img src="photos/photo-recente-1.jpeg" alt="Toyota Corolla"><span class="car__tag is-new">Neuf</span></div><div class="car__body"><span class="car__brand">Toyota</span><h3 class="car__name">Corolla</h3><p class="car__sub">1.8 e-CVT 140 h Active Plus</p><div class="car__meta"><span><svg><use href="#ic-bolt"/></svg> Hybride</span><span><svg><use href="#ic-gauge"/></svg> 5 CV</span></div><div class="car__foot"><span class="car__price">28&nbsp;500&nbsp;€<small>Neuf · sur commande</small></span><a href="pages/vehicules-neufs.html" class="btn btn--primary">Détail</a></div></div></article>
+        <article class="car reveal d2"><div class="car__img"><img src="photos/photo-recente-3.jpeg" alt="Renault Clio V"><span class="car__tag">Occasion</span></div><div class="car__body"><span class="car__brand">Renault</span><h3 class="car__name">Clio V</h3><p class="car__sub">1.0 TCe 90 ch Evolution</p><div class="car__meta"><span><svg><use href="#ic-fuel"/></svg> Essence</span><span><svg><use href="#ic-gauge"/></svg> 5 CV</span></div><div class="car__foot"><span class="car__price">16&nbsp;500&nbsp;€<small>À découvrir</small></span><a href="pages/vehicules.html" class="btn btn--primary">Détail</a></div></div></article>
+      </div>
+      <p class="form-note" style="text-align:center;margin-top:22px">Stock donné à titre d'exemple — il évolue régulièrement. Contactez-nous au <a href="tel:0241623058" style="color:var(--accent);font-weight:700">02 41 62 30 58</a> pour les disponibilités du moment.</p>
+    </div>
+  </section>
+
+  <section class="section--tight"><div class="container"><div class="brands reveal">
+    <img src="photos/marques/marque-renault.png" alt="Renault"><img src="photos/marques/marque-peugeot.png" alt="Peugeot"><img src="photos/marques/marque-citroen.png" alt="Citroën"><img src="photos/marques/marque-volkswagen.png" alt="Volkswagen"><img src="photos/marques/marque-audi.png" alt="Audi"><img src="photos/marques/marque-bmw.png" alt="BMW"><img src="photos/marques/marque-mercedes.png" alt="Mercedes"><img src="photos/marques/marque-opel.png" alt="Opel"><img src="photos/marques/marque-nissan.png" alt="Nissan"><img src="photos/marques/marque-fiat.png" alt="Fiat">
+  </div></div></section>
+
+  <section class="section section--tight"><div class="container"><div class="cta-band reveal">
+    <h2>Parlons de votre véhicule</h2>
+    <p>Un entretien à prévoir, une panne, un projet d'achat ? L'équipe du Garage des Pagannes vous répond et vous conseille.</p>
+    <div class="btn-row"><a href="pages/prise-de-rdv.html" class="btn btn--primary btn--lg"><svg width="18" height="18"><use href="#ic-cal"/></svg> Prendre rendez-vous</a><a href="tel:0241623058" class="btn btn--light btn--lg"><svg width="18" height="18"><use href="#ic-phone"/></svg> 02 41 62 30 58</a></div>
+  </div></div></section>
+</div>
+
+<!-- ===================================================================== -->
+<!-- ====================== PROPOSITION 02 — SIGNATURE ================== -->
+<!-- ===================================================================== -->
+<div class="prop prop--signature">
+  <div class="prop-flag">
+    <span class="tag">02</span> <b>Signature</b> — affirmé &amp; vivant, identité marquée.
+    <span class="vitrine">Site vitrine</span>
+  </div>
+
+  <section class="hero-s">
+    <div class="hero-s__bg"><img src="photos/facade-garage-hero.jpg" alt="Garage des Pagannes"></div>
+    <div class="hero-s__slash"></div>
+    <div class="container">
+      <span class="eyebrow">Garage des Pagannes · Cholet (49)</span>
+      <h1>Entretien.<br>Réparation.<br><span class="red">Vente.</span></h1>
+      <p class="lead">Votre garage toutes marques à Cholet. Mécanique, carrosserie, pneumatiques, climatisation — et même votre contrôle technique : on s'occupe de tout.</p>
+      <div class="btn-row"><a href="pages/prise-de-rdv.html" class="btn btn--primary btn--lg"><svg width="18" height="18"><use href="#ic-cal"/></svg> Prendre rendez-vous</a><a href="pages/contact.html" class="btn btn--ghost btn--lg" style="color:#fff;border-color:rgba(255,255,255,.5)">Demander un devis</a></div>
+      <div class="hero-s__bar">
+        <div><div class="n">30 ans</div><div class="l">à votre service</div></div>
+        <div><div class="n">Toutes</div><div class="l">marques</div></div>
+        <div><div class="n">Prêt</div><div class="l">véhicule de courtoisie</div></div>
+        <div><div class="n">Agréé</div><div class="l">climatisation</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal"><span class="eyebrow">Nos ateliers</span><h2>Tout ce dont votre voiture a besoin</h2></div>
+      <div class="grid grid-2">
+        <article class="svc reveal"><div class="svc__ic"><svg><use href="#ic-wrench"/></svg></div><h3>Révision &amp; service rapide</h3><p>Vidange, freinage, pneumatiques, échappement, éclairage : interventions soignées, souvent sans rendez-vous. Garantie constructeur préservée.</p></article>
+        <article class="svc reveal d1"><div class="svc__ic"><svg><use href="#ic-cog"/></svg></div><h3>Mécanique générale</h3><p>Kit distribution &amp; pompe à eau, embrayage, volant moteur bi-masse, injection. Une équipe rodée à toutes les marques.</p></article>
+        <article class="svc reveal"><div class="svc__ic"><svg><use href="#ic-search"/></svg></div><h3>Diagnostic &amp; recherche de panne</h3><p>Outil de diagnostic KTS Bosch, pannes électriques, alternateur, démarreur. On trouve la cause, on la règle.</p></article>
+        <article class="svc reveal d1"><div class="svc__ic"><svg><use href="#ic-snow"/></svg></div><h3>Climatisation agréée</h3><p>Recharge, fuite, entretien complet du circuit. Atelier agréé pour intervenir sur votre climatisation.</p></article>
+        <article class="svc reveal"><div class="svc__ic"><svg><use href="#ic-shield"/></svg></div><h3>Contrôle technique</h3><p>Pré-contrôle gratuit, prise de rendez-vous, contre-visite offerte. On gère votre échéance de A à Z.</p></article>
+        <article class="svc reveal d1"><div class="svc__ic"><svg><use href="#ic-windshield"/></svg></div><h3>Pare-brise &amp; carrosserie</h3><p>Impact, remplacement, optiques de phares. Pas d'avance de frais, on vous aide à déclarer le sinistre.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight" style="background:var(--ink);color:#fff">
+    <div class="container">
+      <div class="section-head reveal"><span class="eyebrow" style="color:#fff">Nos véhicules</span><h2 style="color:#fff">Neuf &amp; occasion, toutes marques</h2><p class="lead" style="color:rgba(255,255,255,.75)">Véhicules révisés, garantis de 3 à 24 mois, financement sur mesure et reprise de votre ancien véhicule.</p></div>
+      <div class="grid grid-3">
+        <article class="car reveal"><div class="car__img"><img src="photos/photo-recente-2.jpeg" alt="Renault Captur"><span class="car__tag">Occasion</span></div><div class="car__body"><span class="car__brand">Renault</span><h3 class="car__name">Captur</h3><p class="car__sub">1.0 TCe 90 ch Evolution</p><div class="car__meta"><span><svg><use href="#ic-fuel"/></svg> Essence</span><span><svg><use href="#ic-gauge"/></svg> 5 CV</span></div><div class="car__foot"><span class="car__price">19&nbsp;490&nbsp;€<small>À découvrir</small></span><a href="pages/vehicules.html" class="btn btn--primary">Détail</a></div></div></article>
+        <article class="car reveal d1"><div class="car__img"><img src="photos/photo-recente-1.jpeg" alt="Toyota Corolla"><span class="car__tag is-new">Neuf</span></div><div class="car__body"><span class="car__brand">Toyota</span><h3 class="car__name">Corolla</h3><p class="car__sub">1.8 e-CVT 140 h Active Plus</p><div class="car__meta"><span><svg><use href="#ic-bolt"/></svg> Hybride</span><span><svg><use href="#ic-gauge"/></svg> 5 CV</span></div><div class="car__foot"><span class="car__price">28&nbsp;500&nbsp;€<small>Neuf · sur commande</small></span><a href="pages/vehicules-neufs.html" class="btn btn--primary">Détail</a></div></div></article>
+        <article class="car reveal d2"><div class="car__img"><img src="photos/photo-recente-3.jpeg" alt="Renault Clio V"><span class="car__tag">Occasion</span></div><div class="car__body"><span class="car__brand">Renault</span><h3 class="car__name">Clio V</h3><p class="car__sub">1.0 TCe 90 ch Evolution</p><div class="car__meta"><span><svg><use href="#ic-fuel"/></svg> Essence</span><span><svg><use href="#ic-gauge"/></svg> 5 CV</span></div><div class="car__foot"><span class="car__price">16&nbsp;500&nbsp;€<small>À découvrir</small></span><a href="pages/vehicules.html" class="btn btn--primary">Détail</a></div></div></article>
+      </div>
+      <p class="form-note" style="text-align:center;margin-top:22px;color:rgba(255,255,255,.65)">Exemples de notre parc — le stock évolue. Appelez le <a href="tel:0241623058" style="color:#fff;font-weight:700">02 41 62 30 58</a> pour les disponibilités.</p>
+    </div>
+  </section>
+
+  <section class="section--tight" style="padding-top:clamp(44px,6vw,80px)"><div class="container"><div class="brands reveal">
+    <img src="photos/marques/marque-renault.png" alt="Renault"><img src="photos/marques/marque-peugeot.png" alt="Peugeot"><img src="photos/marques/marque-citroen.png" alt="Citroën"><img src="photos/marques/marque-volkswagen.png" alt="Volkswagen"><img src="photos/marques/marque-audi.png" alt="Audi"><img src="photos/marques/marque-bmw.png" alt="BMW"><img src="photos/marques/marque-mercedes.png" alt="Mercedes"><img src="photos/marques/marque-nissan.png" alt="Nissan"><img src="photos/marques/marque-opel.png" alt="Opel"><img src="photos/marques/marque-volvo.png" alt="Volvo">
+  </div></div></section>
+
+  <section class="section section--tight"><div class="container"><div class="cta-band reveal">
+    <h2>Un projet, une panne, une question ?</h2>
+    <p>Le Garage des Pagannes vous accueille du lundi au samedi à Cholet. Prenez rendez-vous ou appelez-nous directement.</p>
+    <div class="btn-row"><a href="pages/prise-de-rdv.html" class="btn btn--primary btn--lg"><svg width="18" height="18"><use href="#ic-cal"/></svg> Prendre rendez-vous</a><a href="tel:0241623058" class="btn btn--light btn--lg"><svg width="18" height="18"><use href="#ic-phone"/></svg> 02 41 62 30 58</a></div>
+  </div></div></section>
+</div>
+
+<!-- ===================================================================== -->
+<!-- ====================== PROPOSITION 03 — PRESTIGE =================== -->
+<!-- ===================================================================== -->
+<div class="prop prop--prestige">
+  <div class="prop-flag">
+    <span class="tag">03</span> <b>Prestige</b> — premium &amp; futuriste, dans l'univers du garage.
+    <span class="vitrine">Site vitrine</span>
+  </div>
+
+  <section class="hero-p">
+    <div class="container">
+      <div class="reveal">
+        <span class="eyebrow">L'automobile, version premium · Cholet</span>
+        <h1>Votre véhicule mérite <span class="glow">le meilleur</span></h1>
+        <p class="lead">Le Garage des Pagannes réunit l'expertise d'un atelier toutes marques et le conseil d'un professionnel de la vente. Diagnostic de pointe, finitions soignées, accompagnement complet — de la révision à la livraison de votre prochaine voiture.</p>
+        <div class="btn-row"><a href="pages/prise-de-rdv.html" class="btn btn--primary btn--lg"><svg width="18" height="18"><use href="#ic-cal"/></svg> Prendre rendez-vous</a><a href="pages/vehicules.html" class="btn btn--ghost btn--lg">Explorer nos véhicules</a></div>
+        <div class="hero-p__chips"><span>Diagnostic Bosch KTS</span><span>Climatisation agréée</span><span>Financement</span><span>Reprise</span></div>
+      </div>
+      <div class="hero-p__media reveal d2">
+        <img src="photos/photo-recente-2.jpeg" alt="Véhicule devant le Garage des Pagannes">
+        <div class="hero-p__glass"><div><div class="n">30+</div><div class="l">ans d'expertise</div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head center reveal"><span class="eyebrow">Notre savoir-faire</span><h2>Une expertise complète, un seul interlocuteur</h2></div>
+      <div class="grid grid-3">
+        <article class="svc reveal"><div class="svc__ic"><svg><use href="#ic-search"/></svg></div><h3>Diagnostic de précision</h3><p>Outil KTS Bosch, recherche de panne mécanique et électrique. On localise l'origine exacte avant toute intervention.</p></article>
+        <article class="svc reveal d1"><div class="svc__ic"><svg><use href="#ic-cog"/></svg></div><h3>Mécanique &amp; entretien</h3><p>Révision, distribution, embrayage, climatisation agréée, pneumatiques. Le tout en préservant la garantie constructeur.</p></article>
+        <article class="svc reveal d2"><div class="svc__ic"><svg><use href="#ic-car"/></svg></div><h3>Vente &amp; recherche dédiée</h3><p>Neuf et occasion toutes marques, financement sur mesure, reprise, et recherche personnalisée du modèle de vos rêves.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal"><span class="eyebrow">La collection</span><h2>Véhicules sélectionnés &amp; garantis</h2><p class="lead">Chaque véhicule est révisé et garanti de 3 à 24 mois. Une exigence de qualité, du premier kilomètre au dernier.</p></div>
+      <div class="grid grid-3">
+        <article class="car reveal"><div class="car__img"><img src="photos/photo-recente-2.jpeg" alt="Renault Captur"><span class="car__tag">Occasion</span></div><div class="car__body"><span class="car__brand">Renault</span><h3 class="car__name">Captur</h3><p class="car__sub">1.0 TCe 90 ch Evolution</p><div class="car__meta"><span><svg><use href="#ic-fuel"/></svg> Essence</span><span><svg><use href="#ic-gauge"/></svg> 5 CV</span></div><div class="car__foot"><span class="car__price">19&nbsp;490&nbsp;€<small>À découvrir</small></span><a href="pages/vehicules.html" class="btn btn--primary">Détail</a></div></div></article>
+        <article class="car reveal d1"><div class="car__img"><img src="photos/photo-recente-1.jpeg" alt="Toyota Corolla"><span class="car__tag is-new">Neuf</span></div><div class="car__body"><span class="car__brand">Toyota</span><h3 class="car__name">Corolla</h3><p class="car__sub">1.8 e-CVT 140 h Active Plus</p><div class="car__meta"><span><svg><use href="#ic-bolt"/></svg> Hybride</span><span><svg><use href="#ic-gauge"/></svg> 5 CV</span></div><div class="car__foot"><span class="car__price">28&nbsp;500&nbsp;€<small>Neuf · sur commande</small></span><a href="pages/vehicules-neufs.html" class="btn btn--primary">Détail</a></div></div></article>
+        <article class="car reveal d2"><div class="car__img"><img src="photos/photo-recente-3.jpeg" alt="Renault Clio V"><span class="car__tag">Occasion</span></div><div class="car__body"><span class="car__brand">Renault</span><h3 class="car__name">Clio V</h3><p class="car__sub">1.0 TCe 90 ch Evolution</p><div class="car__meta"><span><svg><use href="#ic-fuel"/></svg> Essence</span><span><svg><use href="#ic-gauge"/></svg> 5 CV</span></div><div class="car__foot"><span class="car__price">16&nbsp;500&nbsp;€<small>À découvrir</small></span><a href="pages/vehicules.html" class="btn btn--primary">Détail</a></div></div></article>
+      </div>
+      <p class="form-note" style="text-align:center;margin-top:22px">Sélection présentée à titre d'exemple — le parc évolue. <a href="tel:0241623058" style="color:var(--accent);font-weight:700">02 41 62 30 58</a> pour les disponibilités.</p>
+    </div>
+  </section>
+
+  <section class="section section--tight"><div class="container split">
+    <div class="reveal">
+      <span class="eyebrow">L'atelier</span>
+      <h2 style="font-size:clamp(1.9rem,4vw,2.8rem);margin:.35em 0 .6em">Un équipement professionnel, au service de votre sécurité</h2>
+      <p class="lead">Notre objectif : entretenir votre véhicule au meilleur coût, en préservant sa longévité et votre sécurité. Tourisme, utilitaire, camping-car — un devis systématique avant tout travail supplémentaire.</p>
+      <div class="btn-row" style="justify-content:flex-start;margin-top:26px"><a href="pages/ateliers.html" class="btn btn--primary">Découvrir l'atelier <svg width="17" height="17"><use href="#ic-arrow"/></svg></a></div>
+    </div>
+    <div class="split__media reveal d1"><img src="photos/atelier-camping-car.jpg" alt="Atelier camping-car du Garage des Pagannes"></div>
+  </div></section>
+
+  <section class="section--tight"><div class="container"><div class="brands reveal">
+    <img src="photos/marques/marque-renault.png" alt="Renault"><img src="photos/marques/marque-peugeot.png" alt="Peugeot"><img src="photos/marques/marque-citroen.png" alt="Citroën"><img src="photos/marques/marque-volkswagen.png" alt="Volkswagen"><img src="photos/marques/marque-audi.png" alt="Audi"><img src="photos/marques/marque-bmw.png" alt="BMW"><img src="photos/marques/marque-mercedes.png" alt="Mercedes"><img src="photos/marques/marque-volvo.png" alt="Volvo"><img src="photos/marques/marque-seat.png" alt="Seat"><img src="photos/marques/marque-skoda.png" alt="Skoda">
+  </div></div></section>
+
+  <section class="section section--tight"><div class="container"><div class="cta-band reveal">
+    <h2>Prenons rendez-vous</h2>
+    <p>Confiez votre véhicule à une équipe qui en prend soin comme du sien. Réponse rapide, conseil personnalisé.</p>
+    <div class="btn-row"><a href="pages/prise-de-rdv.html" class="btn btn--primary btn--lg"><svg width="18" height="18"><use href="#ic-cal"/></svg> Prendre rendez-vous</a><a href="tel:0241623058" class="btn btn--light btn--lg"><svg width="18" height="18"><use href="#ic-phone"/></svg> 02 41 62 30 58</a></div>
+  </div></div></section>
+</div>
+</main>
+
+<!-- ============ FOOTER (commun, thématisé) ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="photos/logo-garage-pagannes.png" alt="Garage des Pagannes">
+        <p>Votre garage automobile à Cholet depuis plus de 30 ans : vente, entretien et réparation toutes marques.</p>
+      </div>
+      <div>
+        <h4>Le garage</h4>
+        <nav class="footer-links">
+          <a href="index.html">Accueil</a>
+          <a href="pages/vehicules.html">Nos véhicules</a>
+          <a href="pages/ateliers.html">Nos ateliers</a>
+          <a href="pages/prise-de-rdv.html">Prise de rendez-vous</a>
+          <a href="pages/actualites.html">Actualités</a>
+          <a href="pages/contact.html">Contact</a>
+        </nav>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="footer-contact">
+          <li><svg><use href="#ic-pin"/></svg><span>7, rue des Pagannes<br>49300 Cholet</span></li>
+          <li><svg><use href="#ic-phone"/></svg><a href="tel:0241623058">02 41 62 30 58</a></li>
+          <li><svg><use href="#ic-cal"/></svg><a href="pages/contact.html">Formulaire de contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Horaires</h4>
+        <div class="footer-hours">
+          <div><span>Lun – Ven</span><span>8h–12h30 · 14h–19h</span></div>
+          <div><span>Samedi</span><span>8h–12h</span></div>
+          <div><span>Dimanche</span><span>Fermé</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Garage des Pagannes — Tous droits réservés.</span>
+      <span><a href="pages/mentions-legales.html">Mentions légales</a> · <a href="pages/mentions-legales.html#donnees">Données personnelles</a> · <a href="pages/mentions-legales.html#confidentialite">Politique de confidentialité</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ PANNEAU TARIFS (notre proposition commerciale) ============ -->
+<aside class="tarifs-panel" id="tarifs" aria-label="Tarifs de création du site">
+  <button class="tarifs-close" data-close-tarifs aria-label="Fermer"><svg width="20" height="20"><use href="#ic-x"/></svg></button>
+  <div class="container" style="padding-top:64px;padding-bottom:64px">
+    <div class="section-head center" style="margin-inline:auto">
+      <span class="eyebrow" style="justify-content:center">Proposition HETECH</span>
+      <h2>Votre site vitrine, clé en main</h2>
+      <p class="lead" style="margin-inline:auto">Cette maquette vous est proposée par <b>HETECH</b>, création de sites internet. Trois formules pour un site vitrine moderne, rapide et responsive — vous choisissez le style, je le mets en ligne sur votre nom de domaine.</p>
+    </div>
+
+    <div class="grid grid-3" style="align-items:stretch">
+      <div class="tarif-card"><span class="tarif-badge" style="background:var(--muted)">01 · Essentiel</span><div class="price">700&nbsp;€<small></small></div><p style="color:var(--muted);margin-bottom:18px">Un site épuré et élégant, qui va à l'essentiel.</p><ul class="checks" style="gap:10px"><li><span class="ck"><svg><use href="#ic-check"/></svg></span>Design sur mesure</li><li><span class="ck"><svg><use href="#ic-check"/></svg></span>Site 100% responsive (mobile)</li><li><span class="ck"><svg><use href="#ic-check"/></svg></span>Pages : accueil, ateliers, véhicules, contact, mentions légales</li><li><span class="ck"><svg><use href="#ic-check"/></svg></span>Mise en ligne sur votre hébergement</li></ul></div>
+      <div class="tarif-card is-feat"><span class="tarif-badge">02 · Signature</span><div class="price">850&nbsp;€</div><p style="color:var(--muted);margin-bottom:18px">Une identité plus affirmée et vivante, pour se démarquer.</p><ul class="checks" style="gap:10px"><li><span class="ck"><svg><use href="#ic-check"/></svg></span>Tout l'Essentiel, en plus abouti</li><li><span class="ck"><svg><use href="#ic-check"/></svg></span>Animations &amp; composants soignés</li><li><span class="ck"><svg><use href="#ic-check"/></svg></span>Optimisation SEO local (Cholet)</li><li><span class="ck"><svg><use href="#ic-check"/></svg></span>Formulaires de contact &amp; RDV</li></ul></div>
+      <div class="tarif-card"><span class="tarif-badge" style="background:var(--ink)">03 · Prestige</span><div class="price">1&nbsp;000&nbsp;€</div><p style="color:var(--muted);margin-bottom:18px">Un rendu premium et futuriste, haut de gamme.</p><ul class="checks" style="gap:10px"><li><span class="ck"><svg><use href="#ic-check"/></svg></span>Tout Signature, version premium</li><li><span class="ck"><svg><use href="#ic-check"/></svg></span>Effets visuels avancés (verre, animations)</li><li><span class="ck"><svg><use href="#ic-check"/></svg></span>Finitions &amp; détails sur mesure</li><li><span class="ck"><svg><use href="#ic-check"/></svg></span>Accompagnement renforcé</li></ul></div>
+    </div>
+
+    <div class="form-card" style="margin-top:30px">
+      <div class="grid grid-2" style="align-items:center">
+        <div>
+          <h3 style="font-size:1.4rem;margin-bottom:10px">Options &amp; sur-mesure</h3>
+          <ul class="checks" style="gap:10px">
+            <li><span class="ck"><svg><use href="#ic-check"/></svg></span><span><b>Temps de développement supplémentaire</b> : 30 min = 20 € · 2 h = 70 €</span></li>
+            <li><span class="ck"><svg><use href="#ic-check"/></svg></span><span><b>Devis sur mesure</b> pour un besoin spécifique — on en parle ensemble.</span></li>
+            <li><span class="ck"><svg><use href="#ic-check"/></svg></span><span>Vous restez <b>propriétaire de votre domaine et de votre hébergement</b>, sans abonnement chez nous.</span></li>
+          </ul>
+        </div>
+        <div style="text-align:center">
+          <p style="color:var(--muted);margin-bottom:14px">Pour valider une formule ou discuter d'un devis :</p>
+          <a href="mailto:hetechcholet@gmail.com" class="btn btn--primary btn--lg" style="margin-bottom:12px"><svg width="18" height="18"><use href="#ic-mail"/></svg> <span id="hetech-email">hetechcholet@gmail.com</span></a><br>
+          <a href="tel:0643487179" class="btn btn--ghost btn--lg"><svg width="18" height="18"><use href="#ic-phone"/></svg> <span id="hetech-tel">06 43 48 71 79</span></a>
+          <p class="form-note" style="margin-top:14px">Écrivez-nous pour parler d'un potentiel devis — sans engagement.</p>
+        </div>
+      </div>
+    </div>
+    <p class="form-note" style="text-align:center;margin-top:24px">Cette page « Tarifs » concerne la <b>création du site</b> et s'adresse au gérant du garage. Elle ne sera pas visible par les visiteurs du site définitif.</p>
+  </div>
+</aside>
+
+<script src="assets/site.js?v=3"></script>
+</body>
+</html>

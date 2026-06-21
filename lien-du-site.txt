@@ -1,0 +1,17 @@
+GARAGE DES PAGANNES — Maquette de démonstration (HETECH)
+========================================================
+
+Lien du site (à coller dans un mail au client) :
+https://nebuyr168.github.io/garage-des-pagannes/
+
+Dépôt GitHub :
+https://github.com/Nebuyr168/garage-des-pagannes
+
+Astuce : en haut de la page, le client peut basculer entre les 3 styles
+(01 Essentiel · 02 Signature · 03 Prestige) et ouvrir l'onglet « Tarifs ».
+Le style choisi le suit sur toutes les pages.
+
+Contact garage affiché sur le site : 02 41 62 30 58 (Garage des Pagannes, Cholet).
+Contact HETECH (onglet Tarifs) : hetechcholet@gmail.com · 06 99 44 36 39.
+
+Déployé le 19/06/2026.
